@@ -1,8 +1,8 @@
 class FerrumCuda < Formula
   desc "Production-grade LLM inference in Rust with NVIDIA CUDA sm89 support"
   homepage "https://github.com/sizzlecar/ferrum-infer-rs"
-  url "https://github.com/sizzlecar/ferrum-infer-rs/releases/download/v0.21.0/ferrum-linux-x86_64-cuda-sm89.tar.gz"
-  sha256 "6919654af838666ccd32bb94f8c50c899b26a2cd64339136e96f5958084ca713"
+  url "https://github.com/sizzlecar/ferrum-infer-rs/releases/download/v0.22.0/ferrum-linux-x86_64-cuda-sm89.tar.gz"
+  sha256 "adc106a821063bd2d1d351c10922a9bf86f3a0dfa9e110f3fe0ff5565a841b23"
   license "MIT"
 
   depends_on :linux

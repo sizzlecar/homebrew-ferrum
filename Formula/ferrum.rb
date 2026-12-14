@@ -5,15 +5,15 @@ class Ferrum < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/sizzlecar/ferrum-infer-rs/releases/download/v0.21.0/ferrum-macos-aarch64.tar.gz"
-      sha256 "251cf6ed11fd7773a49071d68d65754351ffc913717edb65c4a73d96ec8225dc"
+      url "https://github.com/sizzlecar/ferrum-infer-rs/releases/download/v0.22.0/ferrum-macos-aarch64.tar.gz"
+      sha256 "996f75342c2a5e007123bdbdd7c70dc1a6ae5b7aaf657931617a3dcdb17198ae"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/sizzlecar/ferrum-infer-rs/releases/download/v0.21.0/ferrum-linux-x86_64.tar.gz"
-      sha256 "ecd93222581200d911da4eff789908c6b0d5d8050250d2d269ae5974beeff63b"
+      url "https://github.com/sizzlecar/ferrum-infer-rs/releases/download/v0.22.0/ferrum-linux-x86_64.tar.gz"
+      sha256 "d441b97bda49f084d3efecc5a3229a63913cb9ce95e360812a68644be92822ed"
     end
   end
 
